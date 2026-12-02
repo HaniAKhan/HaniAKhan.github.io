@@ -643,7 +643,7 @@
         <a class="resume__button resume__button--primary" href="${link.href}" download="Hani Khan Resume.pdf" data-resume-download>Download PDF</a>
         <a class="resume__button" href="${link.href}" target="_blank" rel="noopener">Open in new tab</a>
       </div>
-      <img class="resume__page" src="/assets/resume/hani-khan-resume.webp" width="1556" height="2200" alt="A preview of Hani Khan’s resume. Download the PDF or open it in a new tab to read it in full.">`;
+      <img class="resume__page" src="/assets/resume/hani-khan-resume.webp" width="1556" height="2141" alt="A preview of Hani Khan’s resume. Download the PDF or open it in a new tab to read it in full.">`;
     openSheet({ content: view, label: 'Resume' });
   });
 
